@@ -1,4 +1,4 @@
-## ls
+## ls:
 mostra la lista del contenuto della cartella
 ## mkdir:
 crea cartella
