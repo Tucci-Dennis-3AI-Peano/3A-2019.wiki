@@ -20,4 +20,4 @@ source ciao.sh,
 (risultato),
 Mario Verdi,
 Giorgio Rossi,
-Gianni Bianchi,
+Gianni Bianchi
